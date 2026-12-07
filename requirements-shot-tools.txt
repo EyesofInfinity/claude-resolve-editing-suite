@@ -1,0 +1,15 @@
+# For the sound pass, the shot tools (Beat, Grain Match, Depth, Light Comp, Particles camera match, Time FX, Datamosh) and
+# the audio effect scripts. Setup installs these with everything else.
+# python -m pip install -r requirements-shot-tools.txt
+numpy
+scipy
+Pillow
+opencv-python
+soundfile
+librosa
+numba
+av
+matplotlib
+pyloudnorm
+torch
+transformers
